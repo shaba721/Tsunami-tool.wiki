@@ -6,4 +6,4 @@ this guide will help you with all part of the tool!
 
 please click on one of the following topics to see how to use that specific part of the tool!
 
-1. [Shopify Account Generator ](https://github.com/shaba721/Tsunami-tool/wiki/Shopify-Account-Generator)
+1. [Shopify and Food Account Generator ](https://github.com/shaba721/Tsunami-tool/wiki/Shopify-Account-Generator)
