@@ -63,12 +63,16 @@ Once the task have been added your page should look something like this dependin
 ![](https://cdn.discordapp.com/attachments/476184408190353418/600031491891920897/Screen_Shot_2019-07-14_at_2.30.41_PM.png)
 
 once you have your accounts created you will see orange icons towards the left of each task. this will copy the accounts information as well as the site it was created on. in the after picture above, i've copied task 0 info below.
+
 user:pass:site
 IanOsinski@shaba.club:Example!ed31@:Kith
 
-the IanOsinski@shaba.club is the email 
+the IanOsinski@shaba.club is the email
+ 
 the Example!ed31@ is the password 
+
 the Kith is the site
+
 please ignore the colons (:) as they are used as placeholders. 
 
 you may also copy all the accounts information at once by clicking the export button between start and create. 
