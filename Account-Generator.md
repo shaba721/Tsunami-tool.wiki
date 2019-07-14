@@ -42,17 +42,16 @@ __Once all of information in your account page is in, be sure you click the save
 ***
 *when making a few accounts with a catchall* 
 ![](https://cdn.discordapp.com/attachments/476184408190353418/600027225852608512/Screen_Shot_2019-07-14_at_2.13.45_PM.png)
-*when making a few accounts with an email*
-![](https://cdn.discordapp.com/attachments/476184408190353418/600027630938619923/Screen_Shot_2019-07-14_at_2.15.03_PM.png)
+*when making a one accounts with an email*
+![](https://cdn.discordapp.com/attachments/476184408190353418/600048979371360287/Screen_Shot_2019-07-14_at_3.40.08_PM.png)
 *when making alot of accounts with a catchall*
 ![](https://cdn.discordapp.com/attachments/476184408190353418/600027871284559883/Screen_Shot_2019-07-14_at_2.16.18_PM.png)
-*when making alot of accounts with an email*
-![](https://cdn.discordapp.com/attachments/476184408190353418/600028085240201216/Screen_Shot_2019-07-14_at_2.17.11_PM.png)
 *when making accounts with the universal Shopify account feature*
 ![](https://cdn.discordapp.com/attachments/476184408190353418/600028331454496788/Screen_Shot_2019-07-14_at_2.18.09_PM.png)
 *when making food accounts*
 ![](https://cdn.discordapp.com/attachments/476184408190353418/600028705892335636/Screen_Shot_2019-07-14_at_2.19.38_PM.png)
 
+**DO NOT MAKE MORE THAN ONE ACCOUNT PER SITE IF USING AN EMAIL BECAUSE THIS WILL CAUSE AN ERROR**
 
 Once the task have been added your page should look something like this depending on how many task you've made. you will click start in the top right and the catchalls will be completed with something random in the beginning. 
 
