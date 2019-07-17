@@ -13,3 +13,5 @@ please click on one of the following topics to see how to use that specific part
 3. [Nike Account Generator](https://github.com/shaba721/Tsunami-tool/wiki/Nike-Account-Generator) 
 
 4. [Proxy Section](https://github.com/shaba721/Tsunami-tool/wiki/Proxy-section)
+
+5. [Supreme In-Store](https://github.com/shaba721/Tsunami-tool/wiki/supreme-in-store)
