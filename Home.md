@@ -9,3 +9,5 @@ please click on one of the following topics to see how to use that specific part
 1. [Shopify and Food Account Generator ](https://github.com/shaba721/Tsunami-tool/wiki/Account-Generator)
 
 2. [Google Farmer ](https://github.com/shaba721/Tsunami-tool/wiki/Google-Farmer)
+
+3. [Nike Account Generator](https://github.com/shaba721/Tsunami-tool/wiki/Nike-Account-Generator) 
