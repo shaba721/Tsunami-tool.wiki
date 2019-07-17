@@ -11,3 +11,5 @@ please click on one of the following topics to see how to use that specific part
 2. [Google Farmer ](https://github.com/shaba721/Tsunami-tool/wiki/Google-Farmer)
 
 3. [Nike Account Generator](https://github.com/shaba721/Tsunami-tool/wiki/Nike-Account-Generator) 
+
+4. [Proxy Section](https://github.com/shaba721/Tsunami-tool/wiki/Proxy-section)
