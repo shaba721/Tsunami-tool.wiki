@@ -1,6 +1,6 @@
 Tsunami tool is the AIO of all tools.
 
-We currently support a universal shopify account generator, food account generator, proxy generator, proxy scrapper, Captcha farmer, nike account generator, profile importer/exporter, and supreme in store.
+We currently support a universal shopify account generator, food account generator, proxy generator, proxy scraper, Captcha farmer, nike account generator, profile importer/exporter, and supreme in store.
 
 this guide will help you with all part of the tool!
 
