@@ -2,7 +2,7 @@ Welcome to Tsunami tool's google farmer "where one clicks are made!"
 
 We will be going through everything you will need to know about the farmer in this guide! sooooo... lets get to it!
 
-When many people farm google catpcha accounts they often choose to do more than one at a time. when doing so you will have to adjust the settings a little bit. so you will want to go to the settings tab. as shown below: 
+When many people farm google captcha accounts they often choose to do more than one at a time. when doing so you will have to adjust the settings a little bit. so you will want to go to the settings tab. as shown below: 
 
 ![](https://cdn.discordapp.com/attachments/476184408190353418/600043169907736580/Screen_Shot_2019-07-14_at_3.17.08_PM.png)
 
