@@ -2,7 +2,7 @@
 - In order to use the Nike Account Generator in the Tsunami Tool, follow the steps below:
 1. This first thing you will need to do in order to start making accounts is to setup an SMS Provider
 2. Navigate to the Nike Tab in the tool as shown below:
-![](https://cdn.discordapp.com/attachments/551951946484023316/600874033017520128/Capture.PNG)
+![](https://cdn.discordapp.com/attachments/462010285931233280/601203758394769429/Screen_Shot_2019-07-17_at_7.08.06_PM.png)
 3. Next, Click the SMS button at the top, then click "Add SMS" in the top right corner
 4. You will be asked to provide an API Key. This can be found by going to the SMS Provider's site.
 5. Instructions to get your API Key from GETSMS: ([http://www.getsmscode.com/?ref=197380](http://www.getsmscode.com/?ref=197380))
