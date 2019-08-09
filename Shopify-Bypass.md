@@ -6,8 +6,14 @@
 
 1. Navigate to the Shopify section of the tool
 2. Click the create button in the top right corner
-3. Enter the initial bypass link. This is a regular in-stock product that is already on the site
+
+###### Initial Product Mode (For Early Links)
+3. Enter the initial product link. This is a regular in-stock product that is already on the site
 4. Enter the product link, this can be an EL of the product you wish to checkout. If you do not have an EL, you can edit the link when it drops.
+###### Product Mode (Already Loaded)
+3. Enter the product link. This is any product that is already loaded on the site.
+4. Leave initial product empty because you are making a bypass for a product that is already loaded
+
 5. Choose the proxy list of your choice.
 6. Choose the method through which you want the bypass to work. Regardless of what you choose, you are essentially just receiving the checkout link which is really what you need. Browser should be a little faster if you want to checkout in the same browser
 7. Enter the preferred size, retry delay, monitor delay, and number of tasks. Retry/Monitor delay is in MS.
