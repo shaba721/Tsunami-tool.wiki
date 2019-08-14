@@ -1,4 +1,6 @@
 **Guide: Tsunami Tool Proxy Section**
+* Please note that proxies can take a couple minutes before working, they will not be active the second you create them
+* You must delete the proxies from the provider (basically deleting the instances) or you will continue to be charged! I recommend you always double check that they are deleted after you delete them in the tool!!
 - In order to scrape proxies in the Tsunami Tool, follow the steps below:
 1. Navigate to the Proxy Tab (See image below):
 ![](https://cdn.discordapp.com/attachments/505667756675301406/600912582068535307/proxies.PNG)
@@ -16,3 +18,18 @@
 5. After you do this, remove the dead proxies and export your new list!
 
 - In order to generate proxies in the Tsunami Tool, follow the steps below:
+* Follow the steps below to generate proxies with Amazon:
+1. Make an AWS account if you do not have one already here: [Signup Link](https://portal.aws.amazon.com/billing/signup#/start)
+2. Go to: [https://console.aws.amazon.com](https://console.aws.amazon.com)
+3. Navigate to your username in the upper right, then select My Security Credentials
+![](https://cdn.discordapp.com/attachments/449820739021832204/611011973659885577/AWS1.PNG)
+4. Click the Access Keys dropdown
+5. Click Create New Access Key
+6. Click Show Access Key
+7. Copy the Access ID and Secret Access Key and save it in a file
+8. Go to the settings section of the Tsunami Tool
+9. Click choose provider in the Proxy Tab
+10. Choose Amazon Web Services and enter the requested information
+11. Navigate to the Proxies Tab of the tool
+12. Choose the Key you saved, Amazon Web Services, the region of your choice (I recommend the region where your server is located), and the type of instance (Choose one of the smallest instances as it is just for proxies)
+12. You will now see proxies generated! Be sure to delete them when you are done!
