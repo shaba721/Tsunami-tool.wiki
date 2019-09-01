@@ -18,6 +18,7 @@
 5. After you do this, remove the dead proxies and export your new list!
 
 - In order to generate proxies in the Tsunami Tool, follow the steps below:
+
 * Follow the steps below to generate proxies with Amazon:
 1. Make an AWS account if you do not have one already here: [Signup Link](https://portal.aws.amazon.com/billing/signup#/start)
 2. Go to: [https://console.aws.amazon.com](https://console.aws.amazon.com)
@@ -33,3 +34,32 @@
 11. Navigate to the Proxies Tab of the tool
 12. Choose the Key you saved, Amazon Web Services, the region of your choice (I recommend the region where your server is located), and the type of instance (Choose one of the smallest instances as it is just for proxies)
 12. You will now see proxies generated! Be sure to delete them when you are done!
+
+* Follow the steps below to generate proxies with Linode:
+1. Go to: https://cloud.linode.com/
+2. Make an account if you do not have one already
+3. Go to: https://cloud.linode.com/profile/tokens
+4. Create a personal access token
+5. Go to the settings section of the Tsunami Tool
+6. Click choose provider in the Proxy Tab
+7. Choose Linode and input your personal access token and key name
+
+* Follow the steps below to generate proxies with Google:
+1. Go to: https://console.cloud.google.com/ and make an account if you do not have one already
+2. Go to: https://console.cloud.google.com/apis/credentials/serviceaccountkey
+3. Create a service account key, make sure it is in JSON format
+4. Click Choose Google Credention File and select the JSON file
+5. Go to the settings section of the Tsunami Tool
+6. Click choose provider in the Proxy Tab
+7. Choose Google and input your key and name
+
+* Follow the steps below to generate proxies with Vultr:
+- Note: Vultr, similar to digital ocean, doesn't like when people use their services to generate lots of servers as proxies so they ban/limit your account, wouldnt recommend using a main account.
+1. Go to: https://my.vultr.com/
+2. Create an account if you do not have one already
+3. Go to: https://my.vultr.com/settings/#settingsapi
+4. Create a personal access token
+5. I recommend u enable IPV4 and IPV6
+6. Go to the settings section of the Tsunami Tool
+7. Click choose provider in the Proxy Tab
+8. Choose Vultr and input your key and name
